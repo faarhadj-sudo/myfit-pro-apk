@@ -1,0 +1,6 @@
+{
+  "appId": "com.myfitpro.app",
+  "appName": "MY FIT PRO",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
